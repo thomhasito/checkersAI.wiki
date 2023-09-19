@@ -27,6 +27,6 @@ With this combination of algorithms, our AI can make intelligent decisions and p
 
 ## Project Contributors
 
-We would like to thank all contributors who have been involved in the development of this project. Feel free to explore the project's source code and contribute to further improvements.
+I would like to thank all contributors who have been involved in the development of this project. Feel free to explore the project's source code and contribute to further improvements.
 
 Please explore our Wiki for more information about the checkers game and the CheckersAI's AI. Enjoy your gaming and learning experience!
